@@ -1,0 +1,340 @@
+/* {
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+body {
+    min-height: 90vh;
+}
+
+.navbar {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    background-color: black;
+}
+
+.navbar img {
+    height: 40px;
+    text-align: center;
+}
+
+.navbar img:first-child {
+    height: 80px;
+}
+
+a[class='first'] a {
+    display: flex;
+    align-items: ;
+    color: blueviolet
+}
+
+a:first-child:hover {
+    background-color: aquamarine;
+}
+
+.nav main {
+    min-height: 80vh;
+    background-color: bisque;
+}
+
+main {
+    min-height: 80vh;
+    background-color: black;
+}
+
+/* .business-corner {
+    display: flex;
+    margin-top: 30px;
+    height: 20px;
+    width: 10px;
+    justify-content: center;
+    flex-direction: row;
+    text-align: center;
+    gap: 20px;
+}
+
+.business-corner img {
+    height: 80px;
+    width: 40px;
+    margin-left: 30px;
+} */
+/*.first {
+    border: 2px solid rgb(223, 126, 30);
+    border-radius: 4px;
+    color: orange
+}
+
+.union:hover {
+    border: 2px solid rgb(223, 126, 30);
+    border-radius: 4px;
+    color: orange
+}
+
+footer {
+    max-height: 10vh;
+    text-align: center;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body {
+    overflow: hidden;
+    color: white;
+    animation: fade 1s ease-in-out;
+    background-color: black;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: transparent;
+    width: 100vw;
+    height: 100vh;
+    animation: fadeIn 1s ease-in-out;
+}
+
+#stars {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.text,
+.navbar,
+.button {
+    position: relative;
+    z-index: 2;
+}
+
+
+.star {
+    pointer-events: none;
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background-color: white;
+    animation: twinkle 2s infinite;
+    box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.5);
+}
+
+@keyframes twinkle {
+    0% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.5;
+    }
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    animation: slide 1s ease-in-out;
+}
+
+.navbar img {
+    width: 50px;
+    animation: rotate 1s ease-in-out;
+}
+
+.navbar .center-nav a,
+.social a {
+    color: white;
+    margin-left: 10px;
+    font-size: 1.3 rem;
+    transition: all;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.navbar .center-nav a:first-child {
+    color: orange
+}
+
+.navbar .center-nav a:hover,
+.social a:hover {
+    color: orange;
+    text-shadow: 0px 0px 0px rgb(255, 140, 0);
+}
+
+.navbar .center-nav a {
+    text-decoration: none;
+    position: relative;
+}
+
+.navbar .center-nav a::before {
+    content: "";
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 0;
+    background-color: orange;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar .center-nav a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+.text {
+    position: relative;
+    top: 10rem;
+    left: 11rem;
+    letter-spacing: 1px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.text h1 {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 4rem;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.button {
+    color: white;
+    border: 2px solid;
+    position: relative;
+    top: 3rem;
+    padding: 14px 25px;
+    animation: fadeIn 1s ease-in-out 0.5s backwards;
+    border-radius: 6px;
+    transition: all 0.5s ease;
+    margin-right: 10px;
+}
+
+.button:hover {
+    background-color: rgb(255, 140, 0);
+    box-shadow: 0px 0px 10px 2px rgb(255, 140, 0);
+}
+
+.text p {
+    width: 46%;
+    animation: fadeIn 1s ease-in-out 0.5s backwards;
+}
+
+.burger {
+    position: relative;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    width: 90%;
+    padding: 20%;
+    animation: slideInFromBotttom 1s ease-in-out 1.5s backwards;
+}
+
+.burger img {
+    width: 100px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 20px;
+    border: 2px solid white;
+    transition: transform 0.3s ease;
+    animation: fadeIn 1s ease-in-out 2s backwards;
+}
+
+.burger img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+}
+
+.burger-toggle img {
+    position: absolute;
+    width: 38%;
+    height: 74%;
+    right: 47px;
+    top: 7rem;
+    filter: drop-shadow(63px 90px 392px white);
+    animation: fadeIn 1s ease-in-out 2.5s backwards;
+}
+
+.burger,
+.burger-toggle {
+    display: flex;
+}
+
+.burger-toggle img {
+    display: none;
+}
+
+.burger-toggle img.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInFromTop {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromBottom {
+    from {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes rotateIn {
+    from {
+        transform: rotate3d(0, 0, 1, -200deg);
+        opacity: 0;
+    }
+
+    to {
+        transform: none;
+        opacity: 1;
+    }
+}
